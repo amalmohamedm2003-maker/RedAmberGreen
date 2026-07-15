@@ -1,0 +1,53 @@
+{
+  "project_id": "PRJ-004",
+  "project_name": "Delta Support Automation",
+  "overall_status": "Amber",
+  "confidence": "Low",
+  "weighted_score": 2.0,
+  "reasoning": "Delta Support Automation is assessed as Amber. The main drivers are Schedule: Schedule slippage is missing, so the signal is treated cautiously.; Budget: Budget burn or expected burn is missing.. Confidence is reduced because these fields are missing: schedule_slippage_days, expected_budget_spent_percent, milestones_late, stakeholder_sentiment.",
+  "recommendations": [
+    "Re-baseline near-term delivery dates and confirm recovery owners.",
+    "Review spend drivers and agree budget containment or change-control actions.",
+    "Focus the next governance meeting on late milestones and dependency removal.",
+    "Escalate critical blockers with named executive owners and due dates.",
+    "Run a stakeholder reset covering expectations, decisions needed, and communication cadence."
+  ],
+  "missing_fields": [
+    "schedule_slippage_days",
+    "expected_budget_spent_percent",
+    "milestones_late",
+    "stakeholder_sentiment"
+  ],
+  "signals": [
+    {
+      "name": "Schedule",
+      "status": "Amber",
+      "score": 2,
+      "evidence": "Schedule slippage is missing, so the signal is treated cautiously."
+    },
+    {
+      "name": "Budget",
+      "status": "Amber",
+      "score": 2,
+      "evidence": "Budget burn or expected burn is missing."
+    },
+    {
+      "name": "Milestones",
+      "status": "Amber",
+      "score": 2,
+      "evidence": "Milestone total or late milestone count is missing."
+    },
+    {
+      "name": "Blockers",
+      "status": "Amber",
+      "score": 2,
+      "evidence": "2 open blockers, including 0 critical."
+    },
+    {
+      "name": "Stakeholder Sentiment",
+      "status": "Amber",
+      "score": 2,
+      "evidence": "Stakeholder sentiment is missing."
+    }
+  ]
+}

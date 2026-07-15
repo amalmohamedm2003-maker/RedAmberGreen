@@ -1,0 +1,20 @@
+{
+  "project_id": "PRJ-004",
+  "project_name": "Delta Support Automation",
+  "manager": "Maya Thomas",
+  "reporting_date": "2026-07-15",
+  "percent_complete": 52,
+  "schedule_slippage_days": "",
+  "budget_spent_percent": 49,
+  "expected_budget_spent_percent": "",
+  "milestones_total": 8,
+  "milestones_completed": 4,
+  "milestones_late": "",
+  "blockers_open": 2,
+  "critical_blockers": 0,
+  "stakeholder_sentiment": "",
+  "risks": [
+    "Some status fields are missing from the source plan"
+  ],
+  "notes": "Included to prove incomplete data is handled gracefully."
+}

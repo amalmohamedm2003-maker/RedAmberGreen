@@ -1,0 +1,21 @@
+{
+  "project_id": "PRJ-002",
+  "project_name": "Beta Payments Integration",
+  "manager": "Rohan Shah",
+  "reporting_date": "2026-07-15",
+  "percent_complete": 48,
+  "schedule_slippage_days": 9,
+  "budget_spent_percent": 67,
+  "expected_budget_spent_percent": 55,
+  "milestones_total": 10,
+  "milestones_completed": 4,
+  "milestones_late": 2,
+  "blockers_open": 3,
+  "critical_blockers": 0,
+  "stakeholder_sentiment": "mixed",
+  "risks": [
+    "Vendor API contract still changing",
+    "Integration test environment has limited availability"
+  ],
+  "notes": "Delivery team expects a recovery plan after vendor sign-off."
+}

@@ -1,0 +1,44 @@
+{
+  "project_id": "PRJ-001",
+  "project_name": "Alpha CRM Migration",
+  "overall_status": "Green",
+  "confidence": "High",
+  "weighted_score": 1.0,
+  "reasoning": "Alpha CRM Migration is assessed as Green. The main drivers are Schedule: 3 days behind plan.; Budget: Budget burn is 2 percentage points against expected..",
+  "recommendations": [
+    "Continue normal weekly monitoring and keep risk register current."
+  ],
+  "missing_fields": [],
+  "signals": [
+    {
+      "name": "Schedule",
+      "status": "Green",
+      "score": 1,
+      "evidence": "3 days behind plan."
+    },
+    {
+      "name": "Budget",
+      "status": "Green",
+      "score": 1,
+      "evidence": "Budget burn is 2 percentage points against expected."
+    },
+    {
+      "name": "Milestones",
+      "status": "Green",
+      "score": 1,
+      "evidence": "1 of 12 milestones are late."
+    },
+    {
+      "name": "Blockers",
+      "status": "Green",
+      "score": 1,
+      "evidence": "1 open blockers, including 0 critical."
+    },
+    {
+      "name": "Stakeholder Sentiment",
+      "status": "Green",
+      "score": 1,
+      "evidence": "Stakeholder sentiment is positive."
+    }
+  ]
+}

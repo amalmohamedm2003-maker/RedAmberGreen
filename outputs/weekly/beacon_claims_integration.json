@@ -1,0 +1,55 @@
+{
+  "project_id": "PRJ-102",
+  "project_name": "Beacon Claims Integration",
+  "overall_status": "Amber",
+  "confidence": "High",
+  "local_confidence": "High",
+  "llm_confidence": "Not run",
+  "weighted_score": 2.0,
+  "reasoning": "Beacon Claims Integration is assessed as Amber. The main drivers are Schedule: 11 days behind plan.; Budget: Budget burn is 14 percentage points above expected..",
+  "local_reasoning": "Beacon Claims Integration is assessed as Amber. The main drivers are Schedule: 11 days behind plan.; Budget: Budget burn is 14 percentage points above expected..",
+  "llm_reasoning": "",
+  "llm_risk_rating": "Not run",
+  "llm_sentiment": "Not run",
+  "llm_analysis": "",
+  "recommendations": [
+    "Re-baseline near-term delivery dates and confirm recovery owners.",
+    "Review spend drivers and agree budget containment or change-control actions.",
+    "Focus the next governance meeting on late milestones and dependency removal.",
+    "Escalate critical blockers with named executive owners and due dates.",
+    "Run a stakeholder reset covering expectations, decisions needed, and communication cadence."
+  ],
+  "missing_fields": [],
+  "signals": [
+    {
+      "name": "Schedule",
+      "status": "Amber",
+      "score": 2,
+      "evidence": "11 days behind plan."
+    },
+    {
+      "name": "Budget",
+      "status": "Amber",
+      "score": 2,
+      "evidence": "Budget burn is 14 percentage points above expected."
+    },
+    {
+      "name": "Milestones",
+      "status": "Amber",
+      "score": 2,
+      "evidence": "3 of 10 milestones are late."
+    },
+    {
+      "name": "Blockers",
+      "status": "Amber",
+      "score": 2,
+      "evidence": "4 open blockers, including 0 critical."
+    },
+    {
+      "name": "Stakeholder Sentiment",
+      "status": "Amber",
+      "score": 2,
+      "evidence": "Stakeholder sentiment is mixed."
+    }
+  ]
+}

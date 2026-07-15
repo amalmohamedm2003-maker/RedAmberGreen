@@ -1,0 +1,20 @@
+{
+  "project_id": "PRJ-001",
+  "project_name": "Alpha CRM Migration",
+  "manager": "Asha Menon",
+  "reporting_date": "2026-07-15",
+  "percent_complete": 62,
+  "schedule_slippage_days": 3,
+  "budget_spent_percent": 60,
+  "expected_budget_spent_percent": 58,
+  "milestones_total": 12,
+  "milestones_completed": 8,
+  "milestones_late": 1,
+  "blockers_open": 1,
+  "critical_blockers": 0,
+  "stakeholder_sentiment": "positive",
+  "risks": [
+    "User acceptance testing availability is tight"
+  ],
+  "notes": "Core migration is tracking close to plan."
+}

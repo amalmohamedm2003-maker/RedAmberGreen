@@ -1,0 +1,4 @@
+project_id,project_name,overall_status,local_confidence,llm_confidence,llm_risk_rating,llm_sentiment,weighted_score,missing_fields,local_reasoning,llm_reasoning,llm_analysis
+PRJ-101,Apollo Commerce Upgrade,Green,High,Not run,Not run,Not run,1.0,,Apollo Commerce Upgrade is assessed as Green. The main drivers are Schedule: 4 days behind plan.; Budget: Budget burn is 1 percentage points against expected..,,
+PRJ-102,Beacon Claims Integration,Amber,High,Not run,Not run,Not run,2.0,,Beacon Claims Integration is assessed as Amber. The main drivers are Schedule: 11 days behind plan.; Budget: Budget burn is 14 percentage points above expected..,,
+PRJ-103,Cobalt Data Platform,Red,High,Not run,Not run,Not run,3.0,,Cobalt Data Platform is assessed as Red. The main drivers are Schedule: 19 days behind plan.; Budget: Budget burn is 30 percentage points above expected..,,

@@ -1,0 +1,55 @@
+{
+  "project_id": "PRJ-103",
+  "project_name": "Cobalt Data Platform",
+  "overall_status": "Red",
+  "confidence": "High",
+  "local_confidence": "High",
+  "llm_confidence": "High",
+  "weighted_score": 3.0,
+  "reasoning": "The Cobalt Data Platform project, managed by Sara Joseph, is currently in a critical **Red** status with all reporting data fully complete. The project is 19 days behind schedule with four of nine milestones late, and the budget burn is 30 percentage points higher than expected. This variance is compounded by seven open blockers\u2014including two critical issues\u2014which have driven stakeholder sentiment to negative. To address key risks surrounding data quality, potential client escalation, and scope decisions, the project urgently requires an executive decision regarding ownership and a revised project scope.",
+  "local_reasoning": "Cobalt Data Platform is assessed as Red. The main drivers are Schedule: 19 days behind plan.; Budget: Budget burn is 30 percentage points above expected..",
+  "llm_reasoning": "The Cobalt Data Platform project, managed by Sara Joseph, is currently in a critical **Red** status with all reporting data fully complete. The project is 19 days behind schedule with four of nine milestones late, and the budget burn is 30 percentage points higher than expected. This variance is compounded by seven open blockers\u2014including two critical issues\u2014which have driven stakeholder sentiment to negative. To address key risks surrounding data quality, potential client escalation, and scope decisions, the project urgently requires an executive decision regarding ownership and a revised project scope.",
+  "llm_risk_rating": "Critical",
+  "llm_sentiment": "Escalated",
+  "llm_analysis": "The Cobalt Data Platform is facing critical delivery risks driven by unresolved data ownership, critical blockers, and severe budget and schedule overruns, with 4 of 9 milestones currently late. Consequently, stakeholder sentiment is highly negative and has escalated to the client sponsor, necessitating urgent executive intervention to define ownership and restructure the project scope.",
+  "recommendations": [
+    "Re-baseline near-term delivery dates and confirm recovery owners.",
+    "Review spend drivers and agree budget containment or change-control actions.",
+    "Focus the next governance meeting on late milestones and dependency removal.",
+    "Escalate critical blockers with named executive owners and due dates.",
+    "Run a stakeholder reset covering expectations, decisions needed, and communication cadence."
+  ],
+  "missing_fields": [],
+  "signals": [
+    {
+      "name": "Schedule",
+      "status": "Red",
+      "score": 3,
+      "evidence": "19 days behind plan."
+    },
+    {
+      "name": "Budget",
+      "status": "Red",
+      "score": 3,
+      "evidence": "Budget burn is 30 percentage points above expected."
+    },
+    {
+      "name": "Milestones",
+      "status": "Red",
+      "score": 3,
+      "evidence": "4 of 9 milestones are late."
+    },
+    {
+      "name": "Blockers",
+      "status": "Red",
+      "score": 3,
+      "evidence": "7 open blockers, including 2 critical."
+    },
+    {
+      "name": "Stakeholder Sentiment",
+      "status": "Red",
+      "score": 3,
+      "evidence": "Stakeholder sentiment is negative."
+    }
+  ]
+}

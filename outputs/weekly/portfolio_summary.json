@@ -1,0 +1,170 @@
+{
+  "portfolio_counts": {
+    "Green": 1,
+    "Amber": 1,
+    "Red": 1
+  },
+  "projects": [
+    {
+      "project_id": "PRJ-101",
+      "project_name": "Apollo Commerce Upgrade",
+      "overall_status": "Green",
+      "confidence": "High",
+      "local_confidence": "High",
+      "llm_confidence": "Not run",
+      "weighted_score": 1.0,
+      "reasoning": "Apollo Commerce Upgrade is assessed as Green. The main drivers are Schedule: 4 days behind plan.; Budget: Budget burn is 1 percentage points against expected..",
+      "local_reasoning": "Apollo Commerce Upgrade is assessed as Green. The main drivers are Schedule: 4 days behind plan.; Budget: Budget burn is 1 percentage points against expected..",
+      "llm_reasoning": "",
+      "llm_risk_rating": "Not run",
+      "llm_sentiment": "Not run",
+      "llm_analysis": "",
+      "recommendations": [
+        "Continue normal weekly monitoring and keep risk register current."
+      ],
+      "missing_fields": [],
+      "signals": [
+        {
+          "name": "Schedule",
+          "status": "Green",
+          "score": 1,
+          "evidence": "4 days behind plan."
+        },
+        {
+          "name": "Budget",
+          "status": "Green",
+          "score": 1,
+          "evidence": "Budget burn is 1 percentage points against expected."
+        },
+        {
+          "name": "Milestones",
+          "status": "Green",
+          "score": 1,
+          "evidence": "1 of 12 milestones are late."
+        },
+        {
+          "name": "Blockers",
+          "status": "Green",
+          "score": 1,
+          "evidence": "1 open blockers, including 0 critical."
+        },
+        {
+          "name": "Stakeholder Sentiment",
+          "status": "Green",
+          "score": 1,
+          "evidence": "Stakeholder sentiment is positive."
+        }
+      ]
+    },
+    {
+      "project_id": "PRJ-102",
+      "project_name": "Beacon Claims Integration",
+      "overall_status": "Amber",
+      "confidence": "High",
+      "local_confidence": "High",
+      "llm_confidence": "Not run",
+      "weighted_score": 2.0,
+      "reasoning": "Beacon Claims Integration is assessed as Amber. The main drivers are Schedule: 11 days behind plan.; Budget: Budget burn is 14 percentage points above expected..",
+      "local_reasoning": "Beacon Claims Integration is assessed as Amber. The main drivers are Schedule: 11 days behind plan.; Budget: Budget burn is 14 percentage points above expected..",
+      "llm_reasoning": "",
+      "llm_risk_rating": "Not run",
+      "llm_sentiment": "Not run",
+      "llm_analysis": "",
+      "recommendations": [
+        "Re-baseline near-term delivery dates and confirm recovery owners.",
+        "Review spend drivers and agree budget containment or change-control actions.",
+        "Focus the next governance meeting on late milestones and dependency removal.",
+        "Escalate critical blockers with named executive owners and due dates.",
+        "Run a stakeholder reset covering expectations, decisions needed, and communication cadence."
+      ],
+      "missing_fields": [],
+      "signals": [
+        {
+          "name": "Schedule",
+          "status": "Amber",
+          "score": 2,
+          "evidence": "11 days behind plan."
+        },
+        {
+          "name": "Budget",
+          "status": "Amber",
+          "score": 2,
+          "evidence": "Budget burn is 14 percentage points above expected."
+        },
+        {
+          "name": "Milestones",
+          "status": "Amber",
+          "score": 2,
+          "evidence": "3 of 10 milestones are late."
+        },
+        {
+          "name": "Blockers",
+          "status": "Amber",
+          "score": 2,
+          "evidence": "4 open blockers, including 0 critical."
+        },
+        {
+          "name": "Stakeholder Sentiment",
+          "status": "Amber",
+          "score": 2,
+          "evidence": "Stakeholder sentiment is mixed."
+        }
+      ]
+    },
+    {
+      "project_id": "PRJ-103",
+      "project_name": "Cobalt Data Platform",
+      "overall_status": "Red",
+      "confidence": "High",
+      "local_confidence": "High",
+      "llm_confidence": "Not run",
+      "weighted_score": 3.0,
+      "reasoning": "Cobalt Data Platform is assessed as Red. The main drivers are Schedule: 19 days behind plan.; Budget: Budget burn is 30 percentage points above expected..",
+      "local_reasoning": "Cobalt Data Platform is assessed as Red. The main drivers are Schedule: 19 days behind plan.; Budget: Budget burn is 30 percentage points above expected..",
+      "llm_reasoning": "",
+      "llm_risk_rating": "Not run",
+      "llm_sentiment": "Not run",
+      "llm_analysis": "",
+      "recommendations": [
+        "Re-baseline near-term delivery dates and confirm recovery owners.",
+        "Review spend drivers and agree budget containment or change-control actions.",
+        "Focus the next governance meeting on late milestones and dependency removal.",
+        "Escalate critical blockers with named executive owners and due dates.",
+        "Run a stakeholder reset covering expectations, decisions needed, and communication cadence."
+      ],
+      "missing_fields": [],
+      "signals": [
+        {
+          "name": "Schedule",
+          "status": "Red",
+          "score": 3,
+          "evidence": "19 days behind plan."
+        },
+        {
+          "name": "Budget",
+          "status": "Red",
+          "score": 3,
+          "evidence": "Budget burn is 30 percentage points above expected."
+        },
+        {
+          "name": "Milestones",
+          "status": "Red",
+          "score": 3,
+          "evidence": "4 of 9 milestones are late."
+        },
+        {
+          "name": "Blockers",
+          "status": "Red",
+          "score": 3,
+          "evidence": "7 open blockers, including 2 critical."
+        },
+        {
+          "name": "Stakeholder Sentiment",
+          "status": "Red",
+          "score": 3,
+          "evidence": "Stakeholder sentiment is negative."
+        }
+      ]
+    }
+  ]
+}

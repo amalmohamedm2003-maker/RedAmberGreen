@@ -1,0 +1,21 @@
+{
+  "project_id": "PRJ-003",
+  "project_name": "Gamma Data Warehouse",
+  "manager": "Neha Iyer",
+  "reporting_date": "2026-07-15",
+  "percent_complete": 35,
+  "schedule_slippage_days": 21,
+  "budget_spent_percent": 80,
+  "expected_budget_spent_percent": 50,
+  "milestones_total": 9,
+  "milestones_completed": 2,
+  "milestones_late": 4,
+  "blockers_open": 6,
+  "critical_blockers": 2,
+  "stakeholder_sentiment": "negative",
+  "risks": [
+    "Data quality defects remain unresolved",
+    "Client sponsor has escalated missed dates"
+  ],
+  "notes": "Requires executive intervention on scope and data ownership."
+}

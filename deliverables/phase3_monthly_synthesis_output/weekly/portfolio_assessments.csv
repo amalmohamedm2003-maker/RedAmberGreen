@@ -1,0 +1,48 @@
+project_id,project_name,overall_status,local_confidence,llm_confidence,llm_risk_rating,llm_sentiment,weighted_score,missing_fields,local_reasoning,llm_reasoning,llm_analysis
+PRJ-101,Apollo Commerce Upgrade,Green,High,High,Low,Positive,1.0,,Apollo Commerce Upgrade is assessed as Green. The main drivers are Schedule: 4 days behind plan.; Budget: Budget burn is 1 percentage points against expected..,"The Apollo Commerce Upgrade, managed by Anita Rao, maintains an overall Green status with all reporting data fully populated. The project is tracking well with limited technical cleanup required, supported by positive stakeholder sentiment and a stable budget burn that is within just one percentage point of expectations. While there are minor variances—including being four days behind schedule, having one of twelve milestones delayed, and managing a single non-critical blocker—these do not threaten delivery, and the team is actively mitigating risks regarding UAT availability and an API defect to maintain this strong trajectory.","The Apollo Commerce Upgrade project is in a highly stable position with an overall low risk rating, supported by green statuses across schedule, budget, milestones, and blockers. While minor risks such as UAT availability and an API defect exist, the defect only impacts a single non-critical story and does not threaten the broader timeline. Stakeholder sentiment remains positive, reflecting strong confidence in the project's trajectory and the team's ability to maintain steady progress with minimal technical cleanup."
+PRJ-102,Beacon Claims Integration,Amber,High,Unavailable,Unavailable,Unavailable,2.0,,Beacon Claims Integration is assessed as Amber. The main drivers are Schedule: 11 days behind plan.; Budget: Budget burn is 14 percentage points above expected..,"The Beacon Claims Integration project, managed by Vikram Das, is currently at an overall Amber status, with all project health data fully complete and accounted for. This status reflects moderate alignment challenges, as the project is running 11 days behind schedule with three of ten milestones delayed, and the budget burn is 14 percentage points higher than planned. While stakeholder sentiment remains mixed and there are four open, non-critical blockers, the team is actively managing risks related to the vendor API fix and test environment access, with a formal recovery plan expected following an upcoming vendor workshop.","LLM analysis failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash
+Please retry in 33.040030264s. [links {
+  description: ""Learn more about Gemini API quotas""
+  url: ""https://ai.google.dev/gemini-api/docs/rate-limits""
+}
+, violations {
+  quota_metric: ""generativelanguage.googleapis.com/generate_content_free_tier_requests""
+  quota_id: ""GenerateRequestsPerDayPerProjectPerModel-FreeTier""
+  quota_dimensions {
+    key: ""model""
+    value: ""gemini-3.5-flash""
+  }
+  quota_dimensions {
+    key: ""location""
+    value: ""global""
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 33
+}
+]"
+PRJ-103,Cobalt Data Platform,Red,High,Unavailable,Unavailable,Unavailable,3.0,,Cobalt Data Platform is assessed as Red. The main drivers are Schedule: 19 days behind plan.; Budget: Budget burn is 30 percentage points above expected..,"The Cobalt Data Platform project, managed by Sara Joseph, is currently in Red status across all health indicators, with no missing data in this week's report. The project has fallen 19 days behind schedule with four of nine milestones delayed, while the budget burn is 30 percentage points higher than expected. This timeline and financial pressure is compounded by negative stakeholder sentiment and seven open blockers, including two critical issues. To mitigate active risks regarding data quality, pending scope decisions, and potential client escalation, the project urgently requires an executive decision on ownership and a revised scope.","LLM analysis failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash
+Please retry in 16.090687296s. [links {
+  description: ""Learn more about Gemini API quotas""
+  url: ""https://ai.google.dev/gemini-api/docs/rate-limits""
+}
+, violations {
+  quota_metric: ""generativelanguage.googleapis.com/generate_content_free_tier_requests""
+  quota_id: ""GenerateRequestsPerDayPerProjectPerModel-FreeTier""
+  quota_dimensions {
+    key: ""model""
+    value: ""gemini-3.5-flash""
+  }
+  quota_dimensions {
+    key: ""location""
+    value: ""global""
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 16
+}
+]"

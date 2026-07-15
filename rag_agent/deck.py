@@ -1,0 +1,122 @@
+from __future__ import annotations
+
+from collections import Counter
+from pathlib import Path
+
+from rag_agent.io import status_counts, write_text
+
+
+def create_monthly_deck(assessments: list, output_dir: Path) -> tuple[Path, Path]:
+    output_dir.mkdir(parents=True, exist_ok=True)
+    markdown_path = output_dir / "monthly_executive_presentation.md"
+    pptx_path = output_dir / "monthly_executive_presentation.pptx"
+    slides = _build_slides(assessments)
+    write_text(markdown_path, _slides_to_markdown(slides))
+    _write_pptx(slides, pptx_path)
+    return markdown_path, pptx_path
+
+
+def _build_slides(assessments: list) -> list[dict[str, list[str] | str]]:
+    counts = status_counts(assessments)
+    risk_counter = Counter(
+        signal.name
+        for assessment in assessments
+        for signal in assessment.signals
+        if signal.status in {"Amber", "Red"}
+    )
+    top_risks = [name for name, _ in risk_counter.most_common(3)]
+    red_projects = [a.project_name for a in assessments if a.overall_status == "Red"]
+    amber_projects = [a.project_name for a in assessments if a.overall_status == "Amber"]
+
+    return [
+        {
+            "title": "Monthly Project Health Executive Summary",
+            "bullets": [
+                f"Portfolio status: {counts['Green']} Green, {counts['Amber']} Amber, {counts['Red']} Red.",
+                f"{len(assessments)} projects assessed using schedule, budget, milestone, blocker, and sentiment signals.",
+                "Focus this month is on exception management and recovery actions.",
+            ],
+        },
+        {
+            "title": "Portfolio Trend Themes",
+            "bullets": [
+                f"Most common pressure areas: {', '.join(top_risks) if top_risks else 'No material pressure areas'}.",
+                "Projects with multiple Amber or Red signals require closer governance.",
+                "Missing data is treated as Amber to prevent false confidence.",
+            ],
+        },
+        {
+            "title": "Emerging Risks",
+            "bullets": _risk_bullets(assessments),
+        },
+        {
+            "title": "Projects Requiring Attention",
+            "bullets": [
+                f"Red projects: {', '.join(red_projects) if red_projects else 'None'}.",
+                f"Amber projects: {', '.join(amber_projects) if amber_projects else 'None'}.",
+                "Use weekly project outputs as the backup detail for each status.",
+            ],
+        },
+        {
+            "title": "Executive Recommendations",
+            "bullets": _recommendation_bullets(assessments),
+        },
+        {
+            "title": "Decisions Requested",
+            "bullets": [
+                "Confirm executive owners for critical blockers and budget exceptions.",
+                "Approve recovery plans for Red projects within the next reporting cycle.",
+                "Standardize missing project health fields across all plans.",
+            ],
+        },
+    ]
+
+
+def _risk_bullets(assessments: list) -> list[str]:
+    bullets: list[str] = []
+    for assessment in assessments:
+        weak_signals = [s.name for s in assessment.signals if s.status in {"Amber", "Red"}]
+        if weak_signals:
+            bullets.append(f"{assessment.project_name}: watch {', '.join(weak_signals)}.")
+    return bullets[:5] or ["No emerging risks detected from current project inputs."]
+
+
+def _recommendation_bullets(assessments: list) -> list[str]:
+    all_recs: list[str] = []
+    for assessment in assessments:
+        all_recs.extend(assessment.recommendations)
+    unique = list(dict.fromkeys(all_recs))
+    return unique[:5] or ["Continue standard weekly governance cadence."]
+
+
+def _slides_to_markdown(slides: list[dict[str, list[str] | str]]) -> str:
+    chunks = []
+    for index, slide in enumerate(slides, start=1):
+        bullets = "\n".join(f"- {bullet}" for bullet in slide["bullets"])
+        chunks.append(f"## Slide {index}: {slide['title']}\n\n{bullets}")
+    return "\n\n---\n\n".join(chunks) + "\n"
+
+
+def _write_pptx(slides: list[dict[str, list[str] | str]], path: Path) -> None:
+    try:
+        from pptx import Presentation
+        from pptx.util import Inches, Pt
+    except ImportError:
+        return
+
+    prs = Presentation()
+    for slide_data in slides:
+        slide = prs.slides.add_slide(prs.slide_layouts[1])
+        slide.shapes.title.text = str(slide_data["title"])
+        body = slide.placeholders[1].text_frame
+        body.clear()
+        for idx, bullet in enumerate(slide_data["bullets"]):
+            paragraph = body.paragraphs[0] if idx == 0 else body.add_paragraph()
+            paragraph.text = str(bullet)
+            paragraph.level = 0
+            paragraph.font.size = Pt(20)
+
+        footer = slide.shapes.add_textbox(Inches(0.5), Inches(6.9), Inches(9), Inches(0.3))
+        footer.text_frame.text = "Generated by Project Health Reporting Agent"
+
+    prs.save(path)

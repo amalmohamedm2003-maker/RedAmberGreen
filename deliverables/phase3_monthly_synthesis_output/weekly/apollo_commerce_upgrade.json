@@ -1,0 +1,51 @@
+{
+  "project_id": "PRJ-101",
+  "project_name": "Apollo Commerce Upgrade",
+  "overall_status": "Green",
+  "confidence": "High",
+  "local_confidence": "High",
+  "llm_confidence": "High",
+  "weighted_score": 1.0,
+  "reasoning": "The Apollo Commerce Upgrade, managed by Anita Rao, maintains an overall Green status with all reporting data fully populated. The project is tracking well with limited technical cleanup required, supported by positive stakeholder sentiment and a stable budget burn that is within just one percentage point of expectations. While there are minor variances\u2014including being four days behind schedule, having one of twelve milestones delayed, and managing a single non-critical blocker\u2014these do not threaten delivery, and the team is actively mitigating risks regarding UAT availability and an API defect to maintain this strong trajectory.",
+  "local_reasoning": "Apollo Commerce Upgrade is assessed as Green. The main drivers are Schedule: 4 days behind plan.; Budget: Budget burn is 1 percentage points against expected..",
+  "llm_reasoning": "The Apollo Commerce Upgrade, managed by Anita Rao, maintains an overall Green status with all reporting data fully populated. The project is tracking well with limited technical cleanup required, supported by positive stakeholder sentiment and a stable budget burn that is within just one percentage point of expectations. While there are minor variances\u2014including being four days behind schedule, having one of twelve milestones delayed, and managing a single non-critical blocker\u2014these do not threaten delivery, and the team is actively mitigating risks regarding UAT availability and an API defect to maintain this strong trajectory.",
+  "llm_risk_rating": "Low",
+  "llm_sentiment": "Positive",
+  "llm_analysis": "The Apollo Commerce Upgrade project is in a highly stable position with an overall low risk rating, supported by green statuses across schedule, budget, milestones, and blockers. While minor risks such as UAT availability and an API defect exist, the defect only impacts a single non-critical story and does not threaten the broader timeline. Stakeholder sentiment remains positive, reflecting strong confidence in the project's trajectory and the team's ability to maintain steady progress with minimal technical cleanup.",
+  "recommendations": [
+    "Continue normal weekly monitoring and keep risk register current."
+  ],
+  "missing_fields": [],
+  "signals": [
+    {
+      "name": "Schedule",
+      "status": "Green",
+      "score": 1,
+      "evidence": "4 days behind plan."
+    },
+    {
+      "name": "Budget",
+      "status": "Green",
+      "score": 1,
+      "evidence": "Budget burn is 1 percentage points against expected."
+    },
+    {
+      "name": "Milestones",
+      "status": "Green",
+      "score": 1,
+      "evidence": "1 of 12 milestones are late."
+    },
+    {
+      "name": "Blockers",
+      "status": "Green",
+      "score": 1,
+      "evidence": "1 open blockers, including 0 critical."
+    },
+    {
+      "name": "Stakeholder Sentiment",
+      "status": "Green",
+      "score": 1,
+      "evidence": "Stakeholder sentiment is positive."
+    }
+  ]
+}
